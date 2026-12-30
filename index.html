@@ -77,7 +77,7 @@
         </div>
 
         <!-- 2. Sandwich-Button (rechts auf Mobilgeräten) -->
-        <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen">
+        <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
             <span></span>
             <span></span>
             <span></span>
@@ -94,277 +94,320 @@
     </div>
 </header>
 
-    <!-- Hero-Bereich -->
-    <section class="hero" id="start">
-        <div class="hero-content">
-            <h2>Shierin's Hair & Beauty</h2>
-            <p>Schön, dass Sie den Weg zu uns gefunden haben!</p>
-            <a href="leistungen.html" class="btn btn-outline">Zu unseren Leistungen</a>
+<!-- Banner AKTUELLES -->
+<div class="info-banner-overlay" id="infoBanner" role="dialog" aria-modal="true" aria-labelledby="bannerTitle">
+    <div class="info-banner-box">
+        <button class="banner-close" id="closeBanner" aria-label="Banner schließen">&times;</button>
+        
+        <h3 id="bannerTitle">Wir haben Betriebsferien!</h3>
+        <p>
+            Unser Salon ist vorübergehend geschlossen. Ab <strong>Dienstag, den 05.01.2027</strong> sind wir wieder wie gewohnt für Sie da.
+        </p>
+
+        <div class="banner-actions">
+            <button type="button" class="banner-btn-secondary" id="bannerDismissBtn">Schließen</button>
         </div>
-    </section>
+    </div>
+</div>
 
-    <!-- Hauptbereich -->
-    <main id="salon">
+<!-- Hero-Bereich -->
+<section class="hero" id="start">
+    <div class="hero-content">
+        <h2>Shierin's Hair & Beauty</h2>
+        <p>Schön, dass Sie den Weg zu uns gefunden haben!</p>
+        <a href="leistungen.html" class="btn btn-outline">Zu unseren Leistungen</a>
+    </div>
+</section>
 
-        <!-- Feld für die Öffnungszeiten -->
-        <article class="opening-hours-block">
-            <h3>Öffnungszeiten</h3>
-            <ul class="hours-list">
-                <li><span>Dienstag, Donnerstag & Freitag:</span> <span>09:00 – 17:30 Uhr</span></li>
-                <li><span>Mittwoch & Samstag:</span> <span>09:00 – 13:00 Uhr</span></li>
-                <li><span>Montag:</span> <span>Geschlossen</span></li>
-            </ul>
-            <p class="hours-note">Termine nach Vereinbarung unter der <a href="tel:0617423051" class="phone-link">06174 23051</a></p>
-        </article>
+<!-- Hauptbereich -->
+<main id="salon">
 
-        <!-- Container 1: Der Salon -->
-        <article class="salon-block">
-            <h3>Der Salon</h3>
-            <p>Modern - Kreativ - Individuell: Ein Handwerk, das viele Facetten bietet, braucht einen Experten.</p>
-            <br>
-            <p> In unserem Salon erwartet Sie ein Team, das mit Freundlichkeit und Fachwissen gerne für Sie da ist.
-        In unserem modern ausgestatteten Salon setzen wir Ihre Wünsche gekonnt um. </p>
-            
-            <div class="expandable-content">
-                <!-- START: Slider Container -->
-                <div class="slider-container">
-                    <button class="slider-btn prev-btn" aria-label="Vorheriges Bild">&#10094;</button>
-                    
-                    <div class="slider-wrapper">
-                        <div class="slider-track">
-                            <div class="slide">
-                                <img src="picture/slider1.jpg" alt="Innenansicht des Friseursalons SHIERIN'S HAIR & BEAUTY in Königstein im Taunus">
-                            </div>
-                            <div class="slide">
-                                <img src="picture/slider2.jpg" alt="Moderne Ausstattung und Friseurplätze bei SHIERIN'S HAIR & BEAUTY">
-                            </div>
-                            <div class="slide">
-                                <img src="picture/slider3.jpg" alt="Einblick in den gemütlichen Beauty-Bereich des Salons">
-                            </div>
-                            <div class="slide">
-                                <img src="picture/slider4.jpg" alt="Styling- und Pflegeprodukte im Salon SHIERIN'S HAIR & BEAUTY">
-                            </div>
+    <!-- Feld für die Öffnungszeiten -->
+    <article class="opening-hours-block">
+        <h3>Öffnungszeiten</h3>
+        <ul class="hours-list">
+            <li><span>Dienstag, Donnerstag & Freitag:</span> <span>09:00 – 17:30 Uhr</span></li>
+            <li><span>Mittwoch & Samstag:</span> <span>09:00 – 13:00 Uhr</span></li>
+            <li><span>Montag:</span> <span>Geschlossen</span></li>
+        </ul>
+        <p class="hours-note">Termine nach Vereinbarung unter der <a href="tel:0617423051" class="phone-link">06174 23051</a></p>
+    </article>
+
+    <!-- Container 1: Der Salon -->
+    <article class="salon-block">
+        <h3>Der Salon</h3>
+        <p>Modern - Kreativ - Individuell: Ein Handwerk, das viele Facetten bietet, braucht einen Experten.</p>
+        <br>
+        <p>In unserem Salon erwartet Sie ein Team, das mit Freundlichkeit und Fachwissen gerne für Sie da ist. In unserem modern ausgestatteten Salon setzen wir Ihre Wünsche gekonnt um.</p>
+        
+        <div class="expandable-content">
+            <!-- START: Slider Container -->
+            <div class="slider-container">
+                <button class="slider-btn prev-btn" aria-label="Vorheriges Bild">&#10094;</button>
+                
+                <div class="slider-wrapper">
+                    <div class="slider-track">
+                        <div class="slide">
+                            <img src="picture/slider1.jpg" alt="Innenansicht des Friseursalons SHIERIN'S HAIR & BEAUTY in Königstein im Taunus">
+                        </div>
+                        <div class="slide">
+                            <img src="picture/slider2.jpg" alt="Moderne Ausstattung und Friseurplätze bei SHIERIN'S HAIR & BEAUTY">
+                        </div>
+                        <div class="slide">
+                            <img src="picture/slider3.jpg" alt="Einblick in den gemütlichen Beauty-Bereich des Salons">
+                        </div>
+                        <div class="slide">
+                            <img src="picture/slider4.jpg" alt="Styling- und Pflegeprodukte im Salon SHIERIN'S HAIR & BEAUTY">
                         </div>
                     </div>
-
-                    <button class="slider-btn next-btn" aria-label="Nächstes Bild">&#10095;</button>
-                    
-                    <!-- Punkte-Navigation -->
-                    <div class="slider-dots"></div>
                 </div>
-                <!-- ENDE: Slider Container -->
 
+                <button class="slider-btn next-btn" aria-label="Nächstes Bild">&#10095;</button>
+                
+                <!-- Punkte-Navigation -->
+                <div class="slider-dots"></div>
             </div>
-        </article>
+            <!-- ENDE: Slider Container -->
+        </div>
+    </article>
 
-        <!-- Container 2: DAS TEAM -->
-        <article class="salon-block">
-            <h3>Das Team</h3>
-            <p>Unser Team besteht aus Viola Schüßler und Shierin Juillot. Wir betreiben das Handwerk des Friseurs mit Leidenschaft!</p>
-            
-            <div class="expandable-content">
-                <div class="image-grid">
-                    <img src="picture/team.jpg" alt="Das Team von SHIERIN'S HAIR & BEAUTY: Viola Schüßler und Shierin Juillot">
-                </div>
+    <!-- Container 2: DAS TEAM -->
+    <article class="salon-block">
+        <h3>Das Team</h3>
+        <p>Unser Team besteht aus Viola Schüßler und Shierin Juillot. Wir betreiben das Handwerk des Friseurs mit Leidenschaft!</p>
+        
+        <div class="expandable-content">
+            <div class="image-grid">
+                <img src="picture/team.jpg" alt="Das Team von SHIERIN'S HAIR & BEAUTY: Viola Schüßler und Shierin Juillot">
             </div>
-        </article>
+        </div>
+    </article>
 
-        <!-- Container 3: UNSERE LEISTUNGEN -->
-        <article class="salon-block">
-            <h3>Unsere Leistungen</h3>
-            <p>In unserem Friseursalon "Shierin's Hair & Beauty" bieten wir Ihnen eine Vielzahl hochwertiger Leistungen an.</p>
-            
-            <div class="expandable-content">
-                <div class="image-grid">
-                    <img src="picture/scheren.jpg" alt="Hochwertige Friseur-Leistungen und Scherenschnitt bei SHIERIN'S HAIR & BEAUTY">
-                </div>
-                <a href="leistungen.html" class="btn btn-dark">Zu unseren Leistungen</a>
+    <!-- Container 3: UNSERE LEISTUNGEN -->
+    <article class="salon-block">
+        <h3>Unsere Leistungen</h3>
+        <p>In unserem Friseursalon "Shierin's Hair & Beauty" bieten wir Ihnen eine Vielzahl hochwertiger Leistungen an.</p>
+        
+        <div class="expandable-content">
+            <div class="image-grid">
+                <img src="picture/scheren.jpg" alt="Hochwertige Friseur-Leistungen und Scherenschnitt bei SHIERIN'S HAIR & BEAUTY">
             </div>
-        </article>
+            <a href="leistungen.html" class="btn btn-dark">Zu unseren Leistungen</a>
+        </div>
+    </article>
 
-        <!-- Container 4: KONTAKT -->
-        <article class="salon-block">
-            <h3>Kontakt</h3>
-            <p>Bei Fragen stehen wir Ihnen unter der Telefonnummer <a href="tel:0617423051">06174 23051</a> zur Verfügung.</p>
-            
-            <a href="kontakt.html" class="btn btn-dark">Ihr Weg zu uns</a>
-        </article>
+    <!-- Container 4: KONTAKT -->
+    <article class="salon-block">
+        <h3>Kontakt</h3>
+        <p>Bei Fragen stehen wir Ihnen unter der Telefonnummer <a href="tel:0617423051">06174 23051</a> zur Verfügung.</p>
+        
+        <a href="kontakt.html" class="btn btn-dark">Ihr Weg zu uns</a>
+    </article>
 
-    </main>
+</main>
 
-    <!-- Scroll-to-Top Pfeil -->
-    <a href="#" class="back-to-top" id="backToTop" aria-label="Nach oben scrollen">&#9650;</a>
+<!-- Scroll-to-Top Pfeil -->
+<a href="#" class="back-to-top" id="backToTop" aria-label="Nach oben scrollen">&#9650;</a>
 
-    <!-- Footer -->
-    <footer>
-        <p>SHIERIN'S HAIR & BEAUTY</p>
-        <p>ALT FALKENSTEIN 2</p>
-        <p>61462 KÖNIGSTEIN IM TAUNUS</p>
-        <br>
-        <p>TEL.: <a href="tel:0617423051" style="color: inherit; text-decoration: none;">06174 23051</a></p>
-        <nav>
-            <ul>
-                <li><a href="impressum.html">Impressum</a></li>
-                <li><a href="datenschutz.html">Datenschutz</a></li>
-            </ul>
-        </nav>
-    </footer>
+<!-- Footer -->
+<footer>
+    <p>SHIERIN'S HAIR & BEAUTY</p>
+    <p>ALT FALKENSTEIN 2</p>
+    <p>61462 KÖNIGSTEIN IM TAUNUS</p>
+    <br>
+    <p>TEL.: <a href="tel:0617423051" style="color: inherit; text-decoration: none;">06174 23051</a></p>
+    <nav>
+        <ul>
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+    </nav>
+</footer>
 
-    <!-- JavaScript für Sandwich-Menü & Scroll-Pfeil -->
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const menuToggle = document.getElementById('menuToggle');
-            const mainNav = document.getElementById('mainNav');
-            const backToTopBtn = document.getElementById('backToTop');
+<!-- JavaScript für Banner, Sandwich-Menü, Scroll-Pfeil & Slider -->
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        const backToTopBtn = document.getElementById('backToTop');
 
-            // 1. Sandwich-Menü öffnen & schließen
-            if (menuToggle && mainNav) {
-                menuToggle.addEventListener('click', function() {
-                    const isOpen = menuToggle.classList.toggle('is-active');
-                    mainNav.classList.toggle('open');
-                    
-                    // Barrierefreiheit: aria-expanded aktualisieren
-                    menuToggle.setAttribute('aria-expanded', isOpen);
+        // 1. Sandwich-Menü öffnen & schließen
+        if (menuToggle && mainNav) {
+            menuToggle.addEventListener('click', function() {
+                const isOpen = menuToggle.classList.toggle('is-active');
+                mainNav.classList.toggle('open');
+                menuToggle.setAttribute('aria-expanded', isOpen);
+            });
+
+            const navLinks = mainNav.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('is-active');
+                    mainNav.classList.remove('open');
+                    menuToggle.setAttribute('aria-expanded', 'false');
                 });
+            });
+        }
 
-                // 2. Menü schließen, wenn ein Link angeklickt wird
-                const navLinks = mainNav.querySelectorAll('a');
-                navLinks.forEach(link => {
-                    link.addEventListener('click', () => {
-                        menuToggle.classList.remove('is-active');
-                        mainNav.classList.remove('open');
-                        menuToggle.setAttribute('aria-expanded', 'false');
-                    });
+        // 2. Scroll-to-Top Pfeil
+        if (backToTopBtn) {
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 300) {
+                    backToTopBtn.classList.add('show');
+                } else {
+                    backToTopBtn.classList.remove('show');
+                }
+            });
+        }
+
+        // 3. AUTOMATISCHER BILD-SLIDER
+        const track = document.querySelector('.slider-track');
+        const sliderContainer = document.querySelector('.slider-container');
+
+        if (track && sliderContainer) {
+            const slides = Array.from(track.children);
+            const nextBtn = document.querySelector('.next-btn');
+            const prevBtn = document.querySelector('.prev-btn');
+            const dotsContainer = document.querySelector('.slider-dots');
+            const wrapper = document.querySelector('.slider-wrapper');
+
+            let currentIndex = 0;
+            let startX = 0;
+            let isDragging = false;
+            let autoplayTimer = null;
+            const AUTOPLAY_DELAY = 3000;
+
+            slides.forEach((_, index) => {
+                const dot = document.createElement('div');
+                dot.classList.add('dot');
+                if (index === 0) dot.classList.add('active');
+                dot.addEventListener('click', () => {
+                    goToSlide(index);
+                    resetAutoplay();
+                });
+                if (dotsContainer) dotsContainer.appendChild(dot);
+            });
+
+            const dots = dotsContainer ? Array.from(dotsContainer.children) : [];
+
+            function updateSlider() {
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
+                dots.forEach((dot, index) => {
+                    dot.classList.toggle('active', index === currentIndex);
                 });
             }
 
-            // 2. Scroll-to-Top Pfeil
-            if (backToTopBtn) {
-                window.addEventListener('scroll', function() {
-                    if (window.scrollY > 300) {
-                        backToTopBtn.classList.add('show');
-                    } else {
-                        backToTopBtn.classList.remove('show');
-                    }
-                });
+            function goToSlide(index) {
+                currentIndex = index;
+                updateSlider();
             }
 
-            // 3. AUTOMATISCHER BILD-SLIDER
-            const track = document.querySelector('.slider-track');
-            const sliderContainer = document.querySelector('.slider-container');
+            function nextSlide() {
+                currentIndex = (currentIndex + 1) % slides.length;
+                updateSlider();
+            }
 
-            if (track && sliderContainer) {
-                const slides = Array.from(track.children);
-                const nextBtn = document.querySelector('.next-btn');
-                const prevBtn = document.querySelector('.prev-btn');
-                const dotsContainer = document.querySelector('.slider-dots');
-                const wrapper = document.querySelector('.slider-wrapper');
+            function prevSlide() {
+                currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+                updateSlider();
+            }
 
-                let currentIndex = 0;
-                let startX = 0;
-                let isDragging = false;
-                let autoplayTimer = null;
-                const AUTOPLAY_DELAY = 3000;
+            function startAutoplay() {
+                stopAutoplay();
+                autoplayTimer = setInterval(nextSlide, AUTOPLAY_DELAY);
+            }
 
-                // Navigation-Dots erzeugen
-                slides.forEach((_, index) => {
-                    const dot = document.createElement('div');
-                    dot.classList.add('dot');
-                    if (index === 0) dot.classList.add('active');
-                    dot.addEventListener('click', () => {
-                        goToSlide(index);
-                        resetAutoplay();
-                    });
-                    if (dotsContainer) dotsContainer.appendChild(dot);
-                });
-
-                const dots = dotsContainer ? Array.from(dotsContainer.children) : [];
-
-                function updateSlider() {
-                    track.style.transform = `translateX(-${currentIndex * 100}%)`;
-                    dots.forEach((dot, index) => {
-                        dot.classList.toggle('active', index === currentIndex);
-                    });
+            function stopAutoplay() {
+                if (autoplayTimer) {
+                    clearInterval(autoplayTimer);
+                    autoplayTimer = null;
                 }
+            }
 
-                function goToSlide(index) {
-                    currentIndex = index;
-                    updateSlider();
-                }
-
-                function nextSlide() {
-                    currentIndex = (currentIndex + 1) % slides.length;
-                    updateSlider();
-                }
-
-                function prevSlide() {
-                    currentIndex = (currentIndex - 1 + slides.length) % slides.length;
-                    updateSlider();
-                }
-
-                function startAutoplay() {
-                    stopAutoplay();
-                    autoplayTimer = setInterval(nextSlide, AUTOPLAY_DELAY);
-                }
-
-                function stopAutoplay() {
-                    if (autoplayTimer) {
-                        clearInterval(autoplayTimer);
-                        autoplayTimer = null;
-                    }
-                }
-
-                function resetAutoplay() {
-                    stopAutoplay();
-                    startAutoplay();
-                }
-
-                if (nextBtn) {
-                    nextBtn.addEventListener('click', () => {
-                        nextSlide();
-                        resetAutoplay();
-                    });
-                }
-
-                if (prevBtn) {
-                    prevBtn.addEventListener('click', () => {
-                        prevSlide();
-                        resetAutoplay();
-                    });
-                }
-
-                sliderContainer.addEventListener('mouseenter', stopAutoplay);
-                sliderContainer.addEventListener('mouseleave', startAutoplay);
-
-                if (wrapper) {
-                    wrapper.addEventListener('touchstart', (e) => {
-                        stopAutoplay();
-                        startX = e.touches[0].clientX;
-                        isDragging = true;
-                    }, { passive: true });
-
-                    wrapper.addEventListener('touchend', (e) => {
-                        if (!isDragging) return;
-                        const endX = e.changedTouches[0].clientX;
-                        const diffX = startX - endX;
-
-                        if (Math.abs(diffX) > 50) {
-                            if (diffX > 0) nextSlide();
-                            else prevSlide();
-                        }
-                        isDragging = false;
-                        startAutoplay();
-                    });
-                }
-
-                document.addEventListener('visibilitychange', () => {
-                    if (document.hidden) stopAutoplay();
-                    else startAutoplay();
-                });
-
+            function resetAutoplay() {
+                stopAutoplay();
                 startAutoplay();
             }
-        });
-    </script>
+
+            if (nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    nextSlide();
+                    resetAutoplay();
+                });
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', () => {
+                    prevSlide();
+                    resetAutoplay();
+                });
+            }
+
+            sliderContainer.addEventListener('mouseenter', stopAutoplay);
+            sliderContainer.addEventListener('mouseleave', startAutoplay);
+
+            if (wrapper) {
+                wrapper.addEventListener('touchstart', (e) => {
+                    stopAutoplay();
+                    startX = e.touches[0].clientX;
+                    isDragging = true;
+                }, { passive: true });
+
+                wrapper.addEventListener('touchend', (e) => {
+                    if (!isDragging) return;
+                    const endX = e.changedTouches[0].clientX;
+                    const diffX = startX - endX;
+
+                    if (Math.abs(diffX) > 50) {
+                        if (diffX > 0) nextSlide();
+                        else prevSlide();
+                    }
+                    isDragging = false;
+                    startAutoplay();
+                });
+            }
+
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) stopAutoplay();
+                else startAutoplay();
+            });
+
+            startAutoplay();
+        }
+
+        // 4. Start-Banner anzeigen & schließen
+        const infoBanner = document.getElementById('infoBanner');
+        const closeBannerBtn = document.getElementById('closeBanner');
+        const dismissBannerBtn = document.getElementById('bannerDismissBtn');
+
+        if (infoBanner) {
+            const bannerSeen = sessionStorage.getItem('shierinBannerClosed');
+
+            if (!bannerSeen) {
+                setTimeout(() => {
+                    infoBanner.classList.add('is-visible');
+                }, 400);
+            }
+
+            function hideBanner() {
+                infoBanner.classList.remove('is-visible');
+                sessionStorage.setItem('shierinBannerClosed', 'true');
+            }
+
+            if (closeBannerBtn) closeBannerBtn.addEventListener('click', hideBanner);
+            if (dismissBannerBtn) dismissBannerBtn.addEventListener('click', hideBanner);
+
+            infoBanner.addEventListener('click', (e) => {
+                if (e.target === infoBanner) hideBanner();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && infoBanner.classList.contains('is-visible')) {
+                    hideBanner();
+                }
+            });
+        }
+    });
+</script>
 </body>
 </html>
