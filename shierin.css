@@ -39,7 +39,7 @@
 
 .info-banner-box {
     position: relative;
-    background: #ffffff;
+    background: rgba(249, 248, 246, 0.98);
     color: #222222;
     max-width: 480px;
     width: 100%;
@@ -57,9 +57,9 @@
 }
 
 .info-banner-box h3 {
-    font-family: 'Dancing Script', cursive;
+    font-family: 'Raleway', sans-serif;
     font-size: 2.2rem;
-    margin: 0 0 8px;
+    margin: 0 0 6px;
     color: #1a1a1a;
 }
 
