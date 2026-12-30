@@ -65,9 +65,18 @@
     }
     </script>
 </head>
-<body>
+<body style="padding-top: 44px;">
 
-<header>
+<!-- Fester Betriebsferien-Banner ganz oben -->
+<div class="vacation-banner" role="region" aria-label="Hinweis zu den Betriebsferien" style="position:fixed !important; top:0 !important; left:0 !important; right:0 !important; display:block !important; visibility:visible !important; opacity:1 !important; width:100% !important; box-sizing:border-box; background-color: var(--footer-bg); color:black; border-bottom:1px solid rgba(255,255,255,0.14); padding:9px 16px; z-index:9999 !important;">
+    <div class="vacation-banner-inner" style="max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap; text-align:center; font-family:'Raleway', sans-serif; font-size:0.9rem; line-height:1.35;">
+        <p style="margin:0;">
+           <strong style="font-weight:600;">Betriebsferien: Unser Salon ist vorübergehend geschlossen. Ab Dienstag, den 05.01.2027 sind wir wieder wie gewohnt für Sie da. </strong>
+        </p>
+    </div>
+</div>
+
+<header id="siteHeader">
     <div class="header-container">
         <!-- 1. Logo (links) -->
         <div class="logo">
@@ -94,7 +103,7 @@
     </div>
 </header>
 
-<!-- Banner AKTUELLES -->
+<!-- Banner AKTUELLES (Pop-up bleibt erhalten) -->
 <div class="info-banner-overlay" id="infoBanner" role="dialog" aria-modal="true" aria-labelledby="bannerTitle">
     <div class="info-banner-box">
         <button class="banner-close" id="closeBanner" aria-label="Banner schließen">&times;</button>
@@ -231,6 +240,26 @@
         const menuToggle = document.getElementById('menuToggle');
         const mainNav = document.getElementById('mainNav');
         const backToTopBtn = document.getElementById('backToTop');
+        const vacationBanner = document.querySelector('.vacation-banner');
+        const siteHeader = document.getElementById('siteHeader');
+
+        // 0. Abstand für festen Banner & ggf. fixierten Header berechnen
+        function syncTopOffsets() {
+            const bannerHeight = vacationBanner ? vacationBanner.offsetHeight : 0;
+            document.body.style.paddingTop = bannerHeight + 'px';
+
+            if (siteHeader) {
+                const headerStyle = getComputedStyle(siteHeader);
+                if (headerStyle.position === 'fixed' || headerStyle.position === 'sticky') {
+                    siteHeader.style.top = bannerHeight + 'px';
+                    document.body.style.paddingTop = (bannerHeight + siteHeader.offsetHeight) + 'px';
+                } else {
+                    siteHeader.style.top = '';
+                }
+            }
+        }
+        syncTopOffsets();
+        window.addEventListener('resize', syncTopOffsets);
 
         // 1. Sandwich-Menü öffnen & schließen
         if (menuToggle && mainNav) {
@@ -376,7 +405,7 @@
             startAutoplay();
         }
 
-        // 4. Start-Banner anzeigen & schließen
+        // 4. Start-Banner (Pop-up) anzeigen & schließen
         const infoBanner = document.getElementById('infoBanner');
         const closeBannerBtn = document.getElementById('closeBanner');
         const dismissBannerBtn = document.getElementById('bannerDismissBtn');
